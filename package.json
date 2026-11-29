@@ -1,0 +1,15 @@
+{
+  "name": "tool-robot-betvip-web",
+  "version": "3.0.0",
+  "description": "BETVIP premium v3 with slide-out navigation, scroll reveal, wallet and Telegram admin",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
